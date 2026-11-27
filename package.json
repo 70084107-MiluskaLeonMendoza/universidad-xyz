@@ -1,0 +1,19 @@
+{
+  "name": "universidad-xyz-microservicios",
+  "version": "1.0.0",
+  "description": "Plataforma backend basada en microservicios RESTful para gestión académica",
+  "scripts": {
+    "start:estudiantes": "node microservicio-estudiantes/index.js",
+    "start:cursos": "node microservicio-cursos/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mysql2": "^3.9.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4"
+  }
+}
