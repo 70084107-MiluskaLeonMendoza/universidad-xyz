@@ -1,0 +1,19 @@
+CREATE DATABASE IF NOT EXISTS universidad_xyz;
+USE universidad_xyz;
+
+CREATE TABLE IF NOT EXISTS estudiantes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    codigo VARCHAR(20) NOT NULL UNIQUE,
+    nombres VARCHAR(100) NOT NULL,
+    apellidos VARCHAR(100) NOT NULL,
+    correo VARCHAR(120) NOT NULL UNIQUE,
+    carrera VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS cursos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    codigo VARCHAR(20) NOT NULL UNIQUE,
+    nombre VARCHAR(120) NOT NULL,
+    creditos INT NOT NULL,
+    docente VARCHAR(120) NOT NULL
+);
